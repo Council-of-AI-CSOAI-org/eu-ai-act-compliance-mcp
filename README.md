@@ -2,17 +2,14 @@
 
 > Verification is free and public: signed measurement cards and live verification at **https://councilof.ai** — measurement, not certification.
 
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/eu-ai-act-compliance-mcp.html)
-
 # Eu Ai Act Compliance MCP
 
 > **⚖️ Need EU AI Act readiness _for your system_, fast?** This MCP is the free tool. For a tailored
-> readiness pack + a second opinion from the team behind the [CSOAI charter](https://csoai.org),
+> readiness pack + a second opinion from the team behind the [CSOAI charter](https://councilof.ai/charter/),
 >
 > Part of the MEOK governance platform · [councilof.ai](https://councilof.ai) · [csoai.org](https://csoai.org)
 
-[![Council of AI](https://img.shields.io/badge/MEOK-AI%20Labs-667eea)](https://councilof.ai)
-[![PAYG enabled](https://img.shields.io/badge/PAYG-%C2%A30.05%2Fcall-7c3aed?logo=stripe&logoColor=white&labelColor=1a1a2e)](https://councilof.ai/payg)
+[![MEOK AI Labs](https://img.shields.io/badge/MEOK-AI%20Labs-667eea)](https://meok.ai)
 [![GSPC](https://img.shields.io/badge/GSPC-live%20GET%20%2Fapi%2Fgspc-0ea5e9)](https://councilof.ai/api/gspc)
 [![Measurement](https://img.shields.io/badge/Measurement-not%20certification-64748b)](https://councilof.ai/api/gspc)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -52,9 +49,6 @@ export MEOK_PAYG_KEY="your_topup_token"
 - **USDC on Base L2 accepted** — set `MEOK_X402_RECEIVER` and pay via stablecoin.
 - **Backward-compatible** — when `MEOK_PAYG_KEY` is unset, behaviour is unchanged.
 
-**Get a token**: [councilof.ai/payg](https://councilof.ai/payg) (£10 / £50 / £200 top-up tiers).
-
-
 ## ✨ Features
 
 - MCP protocol compliant
@@ -77,13 +71,9 @@ export MEOK_PAYG_KEY="your_topup_token"
 - **MEOK.ai is a shelf / frontend**, not a second Council. Printers and agents must read the live GSPC endpoint — never invent scores, never wrangler a stamp.
 - Prefer honest **UNCHECKABLE** over a fake stamp. This package does **not** certify EU AI Act compliance.
 
-
 ## 🏢 Enterprise
 
 Need custom development, SLA guarantees, or white-label deployment?
-
-
-[View Pricing →](https://councilof.ai/payg) | [Contact Sales →](mailto:sales@councilof.ai)
 
 ## 🤝 Part of the MEOK Ecosystem
 
@@ -105,7 +95,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 <p align="center">
   <sub>Built with 💜 by <a href="https://councilof.ai">Council of AI</a> · UK Companies House 16939677</sub>
 </p>
-
 
 ## Configuration
 
