@@ -21,7 +21,7 @@ dependencies = ["mcp>=1.0.0", "pydantic>=2.0.0"]
 
 [project.urls]
 Homepage = "https://meok.ai"
-Repository = "https://github.com/CSOAI-ORG/eu-ai-act-compliance-mcp"
+Repository = "https://github.com/Council-of-AI-CSOAI-org/eu-ai-act-compliance-mcp"
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]
